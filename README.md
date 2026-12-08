@@ -864,3 +864,9 @@ More Transparent Verification
 **Proof of Work — Evidence-driven verification for public works.**
 
 </div>
+
+<div align="center">
+
+**Developed by [U BARNWAL](https://www.linkedin.com/in/utkarsh-barnwal-1a711b33a), [S GOSWAMI](https://www.linkedin.com/in/sujal-goswami-bb5704353), [A YADAV](https://www.linkedin.com/in/anjali-yadav-597ba6304/) & [S BANIK](https://linkedin.com/in/saratbanik)**
+
+</div>
